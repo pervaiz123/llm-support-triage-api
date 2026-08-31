@@ -1,0 +1,34 @@
+[
+  {
+    "input": "I cannot sign into my account password isn't working",
+    "expected_category": "account"
+  },
+  {
+    "input": "Where is my refund for order 4912?",
+    "expected_category": "billing"
+  },
+  {
+    "input": "The database API endpoint is throwing 500 errors continuously",
+    "expected_category": "technical"
+  },
+  {
+    "input": "Can I get a PDF invoice for last month?",
+    "expected_category": "billing"
+  },
+  {
+    "input": "Your server is down and all system webhooks are failing",
+    "expected_category": "technical"
+  },
+  {
+    "input": "How do I update my payment credit card?",
+    "expected_category": "billing"
+  },
+  {
+    "input": "Random text string blablabla unpredictable",
+    "expected_category": "general"
+  },
+  {
+    "input": "I need help with something strange",
+    "expected_category": "general"
+  }
+]
